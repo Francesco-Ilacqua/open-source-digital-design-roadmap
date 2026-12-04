@@ -1,0 +1,38 @@
+#! /usr/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/usr/lib/ivl/system.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/ivl/va_math.vpi";
+:vpi_module "/usr/lib/ivl/v2009.vpi";
+S_0x55d86756f5c0 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_0x55d86756f750 .scope module, "xor_gate" "xor_gate" 3 2;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /OUTPUT 1 "y";
+o0x7fdbc28d3018 .functor BUFZ 1, c4<z>; HiZ drive
+o0x7fdbc28d3048 .functor BUFZ 1, c4<z>; HiZ drive
+L_0x55d8675b7e80 .functor XOR 1, o0x7fdbc28d3018, o0x7fdbc28d3048, C4<0>, C4<0>;
+v0x55d8675a8c70_0 .net "a", 0 0, o0x7fdbc28d3018;  0 drivers
+v0x55d8675b7ca0_0 .net "b", 0 0, o0x7fdbc28d3048;  0 drivers
+v0x55d8675b7d60_0 .net "y", 0 0, L_0x55d8675b7e80;  1 drivers
+S_0x55d8675a8ac0 .scope module, "cocotb_iverilog_dump" "cocotb_iverilog_dump" 4 1;
+ .timescale -9 -12;
+    .scope S_0x55d8675a8ac0;
+T_0 ;
+    %vpi_call/w 4 3 "$dumpfile", "sim_build_xor/xor_gate.fst" {0 0 0};
+    %vpi_call/w 4 4 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x55d86756f750 {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/2.cocotb_simulation_verification/a.cocotb_basics/xor_gate.sv";
+    "sim_build_xor/cocotb_iverilog_dump.v";

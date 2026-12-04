@@ -1,0 +1,57 @@
+#! /usr/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/usr/lib/ivl/system.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/ivl/va_math.vpi";
+:vpi_module "/usr/lib/ivl/v2009.vpi";
+S_0x55cc76fc1550 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_0x55cc76fc16e0 .scope module, "mux2to1" "mux2to1" 3 1;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /INPUT 1 "sel";
+    .port_info 3 /OUTPUT 1 "y";
+o0x7fdc9b467018 .functor BUFZ 1, c4<z>; HiZ drive
+v0x55cc76ffb4c0_0 .net "a", 0 0, o0x7fdc9b467018;  0 drivers
+o0x7fdc9b467048 .functor BUFZ 1, c4<z>; HiZ drive
+v0x55cc7700a960_0 .net "b", 0 0, o0x7fdc9b467048;  0 drivers
+o0x7fdc9b467078 .functor BUFZ 1, c4<z>; HiZ drive
+v0x55cc7700aa20_0 .net "sel", 0 0, o0x7fdc9b467078;  0 drivers
+v0x55cc7700aac0_0 .var "y", 0 0;
+E_0x55cc76fc1dc0 .event anyedge, v0x55cc7700aa20_0, v0x55cc7700a960_0, v0x55cc76ffb4c0_0;
+S_0x55cc76ffb310 .scope module, "cocotb_iverilog_dump" "cocotb_iverilog_dump" 4 1;
+ .timescale -9 -12;
+    .scope S_0x55cc76fc16e0;
+T_0 ;
+Ewait_0 .event/or E_0x55cc76fc1dc0, E_0x0;
+    %wait Ewait_0;
+    %load/vec4 v0x55cc7700aa20_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %load/vec4 v0x55cc7700a960_0;
+    %store/vec4 v0x55cc7700aac0_0, 0, 1;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0x55cc76ffb4c0_0;
+    %store/vec4 v0x55cc7700aac0_0, 0, 1;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0, $push;
+    .scope S_0x55cc76ffb310;
+T_1 ;
+    %vpi_call/w 4 3 "$dumpfile", "sim_build_mux2to1/mux2to1.fst" {0 0 0};
+    %vpi_call/w 4 4 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x55cc76fc16e0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/2.cocotb_simulation_verification/b.combinational_testing/mux2to1.sv";
+    "sim_build_mux2to1/cocotb_iverilog_dump.v";

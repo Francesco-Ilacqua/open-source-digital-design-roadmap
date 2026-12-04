@@ -1,0 +1,26 @@
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_mux2to1 COCOTB_TESTCASE=  COCOTB_TOPLEVEL=mux2to1 TOPLEVEL_LANG=verilog       \
+	 /usr/bin/vvp -m /home/fx/Projects/polito/accellerators/.venv/lib/python3.14/site-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/sim.vvp -fst  
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/libpython3.14.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/home/fx/Projects/polito/accellerators/.venv/lib/python3.14/site-packages/cocotb/simulator.cpython-314-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.14.0 interpreter at /home/fx/Projects/polito/accellerators/.venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1796398861
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /home/fx/Projects/polito/accellerators/.venv/lib/python3.14/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_mux2to1.test_mux2to1 (1/1)
+     8.00ns INFO     cocotb.mux2to1                     All MUX 2:1 tests passed!
+     8.00ns INFO     cocotb.regression                  test_mux2to1.test_mux2to1 passed
+     8.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test_mux2to1.test_mux2to1      PASS           8.00           0.00      12701.22  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                  8.00           0.00       9302.15  **
+                                                        **************************************************************************************
+FST info: dumpfile sim_build/mux2to1.fst opened for output.
+
+
+Return code: 0

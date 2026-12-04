@@ -1,0 +1,34 @@
+REGRESSION LOG
+Project: half_adder_project
+Date: 2026-12-04 13:38:12.951992+01:00
+==================================================
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_functional,test_exhaustive COCOTB_TESTCASE=  COCOTB_TOPLEVEL=half_adder TOPLEVEL_LANG=verilog       \
+	 /usr/bin/vvp -m /home/fx/Projects/polito/accellerators/.venv/lib/python3.14/site-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/sim.vvp -fst  
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/libpython3.14.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/home/fx/Projects/polito/accellerators/.venv/lib/python3.14/site-packages/cocotb/simulator.cpython-314-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.14.0 interpreter at /home/fx/Projects/polito/accellerators/.venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1796387892
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /home/fx/Projects/polito/accellerators/.venv/lib/python3.14/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_functional.test_half_adder_functional (1/2)
+     3.00ns INFO     cocotb.half_adder                  Functional tests passed!
+     3.00ns INFO     cocotb.regression                  test_functional.test_half_adder_functional passed
+     3.00ns INFO     cocotb.regression                  running test_exhaustive.test_half_adder_exhaustive (2/2)
+     7.00ns INFO     cocotb.half_adder                  Exhaustive verification: 4/4 cases passed!
+     7.00ns INFO     cocotb.regression                  test_exhaustive.test_half_adder_exhaustive passed
+     7.00ns INFO     cocotb.regression                  ****************************************************************************************************
+                                                        ** TEST                                        STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ****************************************************************************************************
+                                                        ** test_functional.test_half_adder_functional   PASS           3.00           0.00       4888.92  **
+                                                        ** test_exhaustive.test_half_adder_exhaustive   PASS           4.00           0.00      29606.16  **
+                                                        ****************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                                7.00           0.00       5659.42  **
+                                                        ****************************************************************************************************
+FST info: dumpfile sim_build/half_adder.fst opened for output.
+
+
+Return code: 0

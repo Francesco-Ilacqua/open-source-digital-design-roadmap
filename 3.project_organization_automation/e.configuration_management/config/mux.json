@@ -1,0 +1,8 @@
+{
+    "project_name": "mux_project",
+    "simulator": "icarus",
+    "top_level": "mux2to1",
+    "language": "verilog",
+    "waves": true,
+    "timeout": 1000
+}

@@ -1,0 +1,72 @@
+$date
+	Thu Dec  3 22:24:04 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_logic_gates $end
+$var wire 1 ! xor_out $end
+$var wire 1 " xnor_out $end
+$var wire 1 # or_out $end
+$var wire 1 $ not_a_out $end
+$var wire 1 % nor_out $end
+$var wire 1 & nand_out $end
+$var wire 1 ' and_out $end
+$var reg 1 ( a $end
+$var reg 1 ) b $end
+$scope module dut $end
+$var wire 1 ( a $end
+$var wire 1 ' and_out $end
+$var wire 1 ) b $end
+$var wire 1 & nand_out $end
+$var wire 1 % nor_out $end
+$var wire 1 $ not_a_out $end
+$var wire 1 # or_out $end
+$var wire 1 " xnor_out $end
+$var wire 1 ! xor_out $end
+$upscope $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 * i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 *
+0)
+0(
+0'
+1&
+1%
+1$
+0#
+1"
+0!
+$end
+#10
+0%
+0"
+1#
+1!
+1)
+b1 *
+#20
+0$
+1(
+0)
+b10 *
+#30
+0&
+1"
+1'
+0!
+1)
+b11 *
+#40
+b100 *

@@ -1,0 +1,8 @@
+{
+    "project_name": "default_project",
+    "simulator": "icarus",
+    "top_level": "half_adder",
+    "language": "verilog",
+    "waves": true,
+    "timeout": 1000
+}
