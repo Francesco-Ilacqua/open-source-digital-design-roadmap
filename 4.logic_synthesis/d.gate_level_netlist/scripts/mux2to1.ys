@@ -1,0 +1,18 @@
+# ==========================================
+# MUX 2:1 - Gate-Level Netlist Generation
+# ==========================================
+
+# Read SystemVerilog source
+read_verilog -sv 4.logic_synthesis/d.gate_level_netlist/rtl/mux2to1.sv
+
+# Select top-level module
+hierarchy -top mux2to1
+
+# Run synthesis
+synth -top mux2to1
+
+# Save synthesis statistics
+tee -o 4.logic_synthesis/d.gate_level_netlist/reports/mux2to1_stat.txt stat
+
+# Export synthesized netlist
+write_verilog -noattr 4.logic_synthesis/d.gate_level_netlist/netlist/mux2to1_netlist.v
