@@ -1,0 +1,40 @@
+SBY 20:44:41 [half_adder_bug] Removing directory '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/half_adder_bug'.
+SBY 20:44:41 [half_adder_bug] Copy '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/rtl/half_adder_bug.sv' to '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/half_adder_bug/src/half_adder_bug.sv'.
+SBY 20:44:41 [half_adder_bug] Copy '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/formal/half_adder_formal.sv' to '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/half_adder_bug/src/half_adder_formal.sv'.
+SBY 20:44:41 [half_adder_bug] engine_0: smtbmc boolector
+SBY 20:44:41 [half_adder_bug] base: starting process "cd half_adder_bug/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 20:44:41 [half_adder_bug] base: finished (returncode=0)
+SBY 20:44:41 [half_adder_bug] prep: starting process "cd half_adder_bug/model; yosys -ql design_prep.log design_prep.ys"
+SBY 20:44:41 [half_adder_bug] prep: finished (returncode=0)
+SBY 20:44:41 [half_adder_bug] smt2: starting process "cd half_adder_bug/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 20:44:41 [half_adder_bug] smt2: finished (returncode=0)
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: starting process "cd half_adder_bug; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 20:44:41 [half_adder_bug] engine_0.induction: starting process "cd half_adder_bug; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 1  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 20:44:41 [half_adder_bug] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 20:44:41 [half_adder_bug] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY 20:44:41 [half_adder_bug] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY 20:44:41 [half_adder_bug] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY 20:44:41 [half_adder_bug] engine_0.induction: ##   0:00:00  Status: passed
+SBY 20:44:41 [half_adder_bug] engine_0.induction: finished (returncode=0)
+SBY 20:44:41 [half_adder_bug] engine_0.induction: Status returned by engine for induction: pass
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  BMC failed!
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Value for anyconst half_adder_formal.a (half_adder_formal.sv:3.26-3.27): 0
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Value for anyconst half_adder_formal.b (half_adder_formal.sv:4.26-4.27): 1
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Assert failed in half_adder_formal: half_adder_formal.sv:22.9-22.33 (_witness_.check_half_adder_formal_sv_22_assert_7)
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: ##   0:00:00  Status: failed
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: finished (returncode=1)
+SBY 20:44:41 [half_adder_bug] engine_0.basecase: Status returned by engine for basecase: FAIL
+SBY 20:44:41 [half_adder_bug] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 20:44:41 [half_adder_bug] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 20:44:41 [half_adder_bug] summary: engine_0 (smtbmc boolector) returned FAIL for basecase
+SBY 20:44:41 [half_adder_bug] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 20:44:41 [half_adder_bug] summary: counterexample trace [basecase]: half_adder_bug/engine_0/trace.vcd
+SBY 20:44:41 [half_adder_bug] summary:   failed assertion half_adder_formal._witness_.check_half_adder_formal_sv_22_assert_7 at half_adder_formal.sv:22.9-22.33
+SBY 20:44:41 [half_adder_bug] DONE (FAIL, rc=2)

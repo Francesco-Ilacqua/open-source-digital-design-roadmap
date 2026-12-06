@@ -1,0 +1,8 @@
+# running in half_adder_bug/src/
+read -formal -sv half_adder_bug.sv half_adder_formal.sv
+prep -top half_adder_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-06T20:39:50" hostname="JET" package="half_adder" id="0" name="default" tests="2" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in half_adder_formal at half_adder_formal.sv:20.9-20.31" time="0" type="ASSERT" location="half_adder_formal.sv:20.9-20.31" id="_witness_.check_half_adder_formal_sv_20_assert_4">
+</testcase>
+<testcase classname="default" name="Property ASSERT in half_adder_formal at half_adder_formal.sv:22.9-22.33" time="0" type="ASSERT" location="half_adder_formal.sv:22.9-22.33" id="_witness_.check_half_adder_formal_sv_22_assert_7">
+</testcase>
+<system-out>SBY 20:39:50 [half_adder] Removing directory '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/half_adder'.
+SBY 20:39:50 [half_adder] Copy '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/rtl/half_adder.sv' to '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/half_adder/src/half_adder.sv'.
+SBY 20:39:50 [half_adder] Copy '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/formal/half_adder_formal.sv' to '/home/fx/Projects/verilog_1/open-source-digital-design-roadmap/5.formal_verification/a.formal_verification_introduction/half_adder/src/half_adder_formal.sv'.
+SBY 20:39:50 [half_adder] engine_0: smtbmc boolector
+SBY 20:39:50 [half_adder] base: starting process &quot;cd half_adder/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 20:39:50 [half_adder] base: finished (returncode=0)
+SBY 20:39:50 [half_adder] prep: starting process &quot;cd half_adder/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 20:39:50 [half_adder] prep: finished (returncode=0)
+SBY 20:39:50 [half_adder] smt2: starting process &quot;cd half_adder/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 20:39:50 [half_adder] smt2: finished (returncode=0)
+SBY 20:39:50 [half_adder] engine_0.basecase: starting process &quot;cd half_adder; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 20:39:50 [half_adder] engine_0.induction: starting process &quot;cd half_adder; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 1  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY 20:39:50 [half_adder] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 20:39:50 [half_adder] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 20:39:50 [half_adder] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 20:39:50 [half_adder] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 20:39:50 [half_adder] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 20:39:50 [half_adder] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY 20:39:50 [half_adder] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY 20:39:50 [half_adder] engine_0.induction: ##   0:00:00  Status: passed
+SBY 20:39:50 [half_adder] engine_0.basecase: finished (returncode=0)
+SBY 20:39:50 [half_adder] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 20:39:50 [half_adder] engine_0.induction: finished (returncode=0)
+SBY 20:39:50 [half_adder] engine_0.induction: Status returned by engine for induction: pass
+SBY 20:39:50 [half_adder] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 20:39:50 [half_adder] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 20:39:50 [half_adder] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 20:39:50 [half_adder] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 20:39:50 [half_adder] summary: engine_0 did not produce any traces
+SBY 20:39:50 [half_adder] summary: successful proof by k-induction.
+SBY 20:39:50 [half_adder] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

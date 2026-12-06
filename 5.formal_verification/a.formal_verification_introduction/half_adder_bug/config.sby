@@ -1,0 +1,15 @@
+
+[options]
+mode prove
+depth 1
+
+[engines]
+smtbmc boolector
+
+[script]
+read -formal -sv half_adder_bug.sv half_adder_formal.sv
+prep -top half_adder_formal
+
+[files]
+rtl/half_adder_bug.sv
+formal/half_adder_formal.sv

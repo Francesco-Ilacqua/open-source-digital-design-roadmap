@@ -1,0 +1,7 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+engine_0 (smtbmc boolector) returned FAIL for basecase
+engine_0 (smtbmc boolector) returned pass for induction
+counterexample trace [basecase]: engine_0/trace.vcd
+counterexample trace [basecase]: engine_0/trace.yw
+  failed assertion half_adder_formal._witness_.check_half_adder_formal_sv_22_assert_7 at half_adder_formal.sv:22.9-22.33

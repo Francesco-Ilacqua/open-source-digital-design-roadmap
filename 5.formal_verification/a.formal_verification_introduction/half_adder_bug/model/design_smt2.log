@@ -1,0 +1,102 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `half_adder_formal'. Setting top module to half_adder_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \half_adder_formal
+Used module:     \half_adder
+
+2.2. Analyzing design hierarchy..
+Top module:  \half_adder_formal
+Used module:     \half_adder
+Removed 0 unused modules.
+Module half_adder_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== half_adder ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        2 cells
+        1   $or
+        1   $xor
+
+=== half_adder_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        4 public wires
+        4 public wire bits
+        8 cells
+        1   $and
+        2   $anyconst
+        2   $assert
+        2   $eq
+        1   $xor
+        1 submodules
+        1   half_adder
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       10 half_adder_formal
+        2 half_adder
+
+        +----------Count including submodules.
+        | 
+       12 wires
+       12 wire bits
+        8 public wires
+        8 public wire bits
+        4 ports
+        4 port bits
+        - memories
+        - memory bits
+        - processes
+       10 cells
+        1   $and
+        2   $anyconst
+        2   $assert
+        2   $eq
+        1   $or
+        2   $xor
+        1 submodules
+        1   half_adder
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module half_adder.
+Creating SMT-LIBv2 representation of module half_adder_formal.
+
+End of script. Logfile hash: 6651903c25, time: 0.00s, user: 0.01s, system: 0.00s, MEM: 17.47 MB peak
+Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 34% 2x write_smt2 (0 sec), 34% 2x read_rtlil (0 sec), ...
