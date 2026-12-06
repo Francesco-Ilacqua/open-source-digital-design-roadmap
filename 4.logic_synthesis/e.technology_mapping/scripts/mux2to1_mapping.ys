@@ -1,0 +1,39 @@
+# ==========================================
+
+# MUX 2:1 - Technology Mapping
+
+# Nangate45 Standard Cell Library
+
+# ==========================================
+
+# Read the standard-cell library
+
+read_liberty -lib /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+# Read SystemVerilog source
+
+read_verilog -sv 4.logic_synthesis/e.technology_mapping/rtl/mux2to1.sv
+
+# Select top-level module
+
+hierarchy -top mux2to1
+
+# Run generic synthesis without ABC mapping
+
+synth -top mux2to1 -noabc
+
+# Map generic logic to Nangate45 cells
+
+abc -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+# Remove unused logic
+
+clean
+
+# Print technology-mapped statistics
+
+stat -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+# Export mapped netlist
+
+write_verilog -noattr 4.logic_synthesis/e.technology_mapping/netlist/mux2to1_mapped.v

@@ -1,0 +1,39 @@
+# ==========================================
+
+# MUX 2:1 - Technology Mapped Report
+
+# Nangate45
+
+# ==========================================
+
+# Define technology library
+
+read_liberty -lib /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+# Read RTL
+
+read_verilog -sv 4.logic_synthesis/f.synthesis_reports/rtl/mux2to1.sv
+
+# Select top module
+
+hierarchy -top mux2to1
+
+# Run generic synthesis without ABC
+
+synth -top mux2to1 -noabc
+
+# Perform technology mapping
+
+abc -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+# Remove unused logic
+
+clean
+
+# Generate technology-mapped statistics
+
+tee -o 4.logic_synthesis/f.synthesis_reports/reports/mapped_stat.txt stat -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+# Export mapped netlist
+
+write_verilog -noattr 4.logic_synthesis/f.synthesis_reports/netlist/mux2to1_mapped.v

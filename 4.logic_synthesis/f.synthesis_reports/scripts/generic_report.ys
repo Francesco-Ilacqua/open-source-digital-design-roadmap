@@ -1,0 +1,18 @@
+# ==========================================
+# MUX 2:1 - Generic Synthesis Report
+# ==========================================
+
+# Read RTL
+read_verilog -sv 4.logic_synthesis/f.synthesis_reports/rtl/mux2to1.sv
+
+# Select top module
+hierarchy -top mux2to1
+
+# Run generic synthesis
+synth -top mux2to1
+
+# Generate statistics report
+tee -o 4.logic_synthesis/f.synthesis_reports/reports/generic_stat.txt stat
+
+# Export generic netlist
+write_verilog -noattr 4.logic_synthesis/f.synthesis_reports/netlist/mux2to1_generic.v
