@@ -1,0 +1,16 @@
+
+# Simulation build directories
+**/sim_build*/
+**/sim_build/
+
+# Cocotb results
+**/results.xml
+
+# Waveform files
+**/*.fst
+**/*.vcd
+**/*.vpi
+
+# Python temporary files
+**/__pycache__/
+*.pyc
