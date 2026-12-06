@@ -1,0 +1,5 @@
+
+6. Executing EQUIV_STATUS pass.
+Found 1 $equiv cells in equiv_mux:
+  Of those cells 1 are proven and 0 are unproven.
+  Equivalence successfully proven!

@@ -1,0 +1,15 @@
+
+read_verilog -sv 5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv
+read_verilog -sv 5.formal_verification/d.sequential_equivalence/rtl/register_bug.sv
+
+proc
+opt
+
+equiv_make register_reference register_bug equiv_register_bug
+
+hierarchy -top equiv_register_bug
+
+equiv_simple
+equiv_induct
+
+tee -o 5.formal_verification/d.sequential_equivalence/reports/bug_equivalence_status.txt equiv_status -assert

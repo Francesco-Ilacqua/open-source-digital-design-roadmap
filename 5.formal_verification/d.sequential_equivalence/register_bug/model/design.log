@@ -1,0 +1,353 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: register_reference.sv
+Parsing formal SystemVerilog input from `register_reference.sv' to AST representation.
+Storing AST representation for module `$abstract\register_reference'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: register_bug.sv
+Parsing formal SystemVerilog input from `register_bug.sv' to AST representation.
+Storing AST representation for module `$abstract\register_bug'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: register_formal.sv
+Parsing formal SystemVerilog input from `register_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\register_formal'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\register_formal'.
+Generating RTLIL representation for module `\register_formal'.
+
+4.2.1. Analyzing design hierarchy..
+Top module:  \register_formal
+
+4.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\register_bug'.
+Generating RTLIL representation for module `\register_bug'.
+
+4.2.3. Executing AST frontend in derive mode using pre-parsed AST for module `\register_reference'.
+Generating RTLIL representation for module `\register_reference'.
+
+4.2.4. Analyzing design hierarchy..
+Top module:  \register_formal
+Used module:     \register_bug
+Used module:     \register_reference
+
+4.2.5. Analyzing design hierarchy..
+Top module:  \register_formal
+Used module:     \register_bug
+Used module:     \register_reference
+Removing unused module `$abstract\register_formal'.
+Removing unused module `$abstract\register_bug'.
+Removing unused module `$abstract\register_reference'.
+Removed 3 unused modules.
+Module register_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.3. Executing PROC pass (convert processes to netlists).
+
+4.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $register_reference.sv:8$proc$13 in module register_reference.
+Marked 1 switch rules as full_case in process $register_formal.sv:31$proc$5 in module register_formal.
+Removed a total of 0 dead cases.
+
+4.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 5 assignments to connections.
+
+4.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\register_formal.$register_formal.sv:15$proc$11'.
+  Set init value: \past_valid = 1'0
+Found init rule in `\register_formal.$register_formal.sv:4$proc$10'.
+  Set init value: \clk = 1'0
+
+4.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~2 debug messages>
+
+4.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\register_reference.$register_reference.sv:8$proc$13'.
+     1/1: $0\q[0:0]
+Creating decoders for process `\register_bug.$register_bug.sv:8$proc$12'.
+Creating decoders for process `\register_formal.$register_formal.sv:15$proc$11'.
+Creating decoders for process `\register_formal.$register_formal.sv:4$proc$10'.
+Creating decoders for process `\register_formal.$register_formal.sv:31$proc$5'.
+     1/2: $register_formal.sv:35$assert$8_EN
+     2/2: $register_formal.sv:33$assume$7_EN
+Creating decoders for process `\register_formal.$register_formal.sv:6$proc$1'.
+
+4.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\register_reference.\q' using process `\register_reference.$register_reference.sv:8$proc$13'.
+  created $dff cell `$procdff$23' with positive edge clock.
+Creating register for signal `\register_bug.\q' using process `\register_bug.$register_bug.sv:8$proc$12'.
+  created $dff cell `$procdff$24' with positive edge clock.
+Creating register for signal `\register_formal.\past_valid' using process `\register_formal.$register_formal.sv:31$proc$5'.
+  created $ff cell `$procdff$25' with global clock.
+Creating register for signal `\register_formal.\clk' using process `\register_formal.$register_formal.sv:6$proc$1'.
+  created $ff cell `$procdff$26' with global clock.
+
+4.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\register_reference.$register_reference.sv:8$proc$13'.
+Removing empty process `register_reference.$register_reference.sv:8$proc$13'.
+Removing empty process `register_bug.$register_bug.sv:8$proc$12'.
+Removing empty process `register_formal.$register_formal.sv:15$proc$11'.
+Removing empty process `register_formal.$register_formal.sv:4$proc$10'.
+Found and cleaned up 1 empty switch in `\register_formal.$register_formal.sv:31$proc$5'.
+Removing empty process `register_formal.$register_formal.sv:31$proc$5'.
+Removing empty process `register_formal.$register_formal.sv:6$proc$1'.
+Cleaned up 2 empty switches.
+
+4.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_reference.
+Optimizing module register_bug.
+Optimizing module register_formal.
+<suppressed ~2 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_reference.
+Optimizing module register_bug.
+Optimizing module register_formal.
+
+4.6. Executing CHECK pass (checking for obvious problems).
+Checking module register_reference...
+Checking module register_bug...
+Checking module register_formal...
+Found and reported 0 problems.
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_reference..
+Finding unused cells or wires in module \register_bug..
+Finding unused cells or wires in module \register_formal..
+Removed 1 unused cells and 14 unused wires.
+<suppressed ~4 debug messages>
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_reference.
+Optimizing module register_bug.
+Optimizing module register_formal.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_reference'.
+Computing hashes of 2 cells of `\register_reference'.
+Finding duplicate cells in `\register_reference'.
+Finding identical cells in module `\register_bug'.
+Computing hashes of 1 cells of `\register_bug'.
+Finding duplicate cells in `\register_bug'.
+Finding identical cells in module `\register_formal'.
+Computing hashes of 12 cells of `\register_formal'.
+Finding duplicate cells in `\register_formal'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_reference..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_bug..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \register_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_reference.
+  Optimizing cells in module \register_bug.
+  Optimizing cells in module \register_formal.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_reference'.
+Computing hashes of 2 cells of `\register_reference'.
+Finding duplicate cells in `\register_reference'.
+Finding identical cells in module `\register_bug'.
+Computing hashes of 1 cells of `\register_bug'.
+Finding duplicate cells in `\register_bug'.
+Finding identical cells in module `\register_formal'.
+Computing hashes of 12 cells of `\register_formal'.
+Finding duplicate cells in `\register_formal'.
+Removed a total of 0 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_reference..
+Finding unused cells or wires in module \register_bug..
+Finding unused cells or wires in module \register_formal..
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_reference.
+Optimizing module register_bug.
+Optimizing module register_formal.
+
+4.8.8. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_reference..
+Finding unused cells or wires in module \register_bug..
+Finding unused cells or wires in module \register_formal..
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_reference.
+Optimizing module register_bug.
+Optimizing module register_formal.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_reference'.
+Computing hashes of 2 cells of `\register_reference'.
+Finding duplicate cells in `\register_reference'.
+Finding identical cells in module `\register_bug'.
+Computing hashes of 1 cells of `\register_bug'.
+Finding duplicate cells in `\register_bug'.
+Finding identical cells in module `\register_formal'.
+Computing hashes of 12 cells of `\register_formal'.
+Finding duplicate cells in `\register_formal'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_reference..
+Finding unused cells or wires in module \register_bug..
+Finding unused cells or wires in module \register_formal..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Executing SORT pass.
+
+4.14. Printing statistics.
+
+=== register_bug ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $dff
+
+=== register_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       10 wires
+       10 wire bits
+        6 public wires
+        6 public wire bits
+       10 cells
+        2   $anyseq
+        2   $check
+        1   $eq
+        2   $ff
+        1   $logic_not
+        2   $mux
+        2 submodules
+        1   register_bug
+        1   register_reference
+
+=== register_reference ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        5 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        2 cells
+        1   $dff
+        1   $mux
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       13 register_formal
+        1 register_bug
+        2 register_reference
+
+        +----------Count including submodules.
+        | 
+       19 wires
+       19 wire bits
+       14 public wires
+       14 public wire bits
+        8 ports
+        8 port bits
+        - memories
+        - memory bits
+        - processes
+       13 cells
+        2   $anyseq
+        2   $check
+        2   $dff
+        1   $eq
+        2   $ff
+        1   $logic_not
+        3   $mux
+        2 submodules
+        1   register_bug
+        1   register_reference
+
+4.15. Executing CHECK pass (checking for obvious problems).
+Checking module register_bug...
+Checking module register_formal...
+Checking module register_reference...
+Found and reported 0 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `register_formal'. Setting top module to register_formal.
+
+5.1. Analyzing design hierarchy..
+Top module:  \register_formal
+Used module:     \register_bug
+Used module:     \register_reference
+
+5.2. Analyzing design hierarchy..
+Top module:  \register_formal
+Used module:     \register_bug
+Used module:     \register_reference
+Removed 0 unused modules.
+Module register_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 3e11f4e8c6, time: 0.01s, user: 0.01s, system: 0.00s, MEM: 19.38 MB peak
+Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 15% 4x read_verilog (0 sec), 14% 3x opt_merge (0 sec), ...

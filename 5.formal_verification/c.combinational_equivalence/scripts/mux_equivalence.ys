@@ -1,0 +1,9 @@
+read_verilog -sv 5.formal_verification/c.combinational_equivalence/rtl/mux_reference.sv
+read_verilog -sv 5.formal_verification/c.combinational_equivalence/rtl/mux_alternative.sv
+
+equiv_make mux_reference mux_alternative equiv_mux
+hierarchy -top equiv_mux
+
+equiv_simple
+
+tee -o 5.formal_verification/c.combinational_equivalence/reports/equivalence_status.txt equiv_status -assert

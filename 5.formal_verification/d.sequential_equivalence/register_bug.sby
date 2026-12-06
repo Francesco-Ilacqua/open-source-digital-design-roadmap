@@ -1,0 +1,16 @@
+[options]
+mode bmc
+depth 5
+multiclock on
+
+[engines]
+smtbmc boolector
+
+[script]
+read -formal -sv register_reference.sv register_bug.sv register_formal.sv
+prep -top register_formal
+
+[files]
+rtl/register_reference.sv
+rtl/register_bug.sv
+rtl/register_formal.sv

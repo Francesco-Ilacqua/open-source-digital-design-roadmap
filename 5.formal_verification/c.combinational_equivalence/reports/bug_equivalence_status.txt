@@ -1,0 +1,7 @@
+
+6. Executing EQUIV_STATUS pass.
+Found 1 $equiv cells in equiv_mux_bug:
+  Of those cells 0 are proven and 1 are unproven.
+  Unproven $equiv $auto$equiv_make.cc:260:find_same_wires$6: \y_gold \y_gate
+Found a total of 1 unproven $equiv cells.
+ERROR: Found 1 unproven $equiv cells in 'equiv_status -assert'.

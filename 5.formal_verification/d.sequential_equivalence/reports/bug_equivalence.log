@@ -1,0 +1,204 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `5.formal_verification/d.sequential_equivalence/scripts/register_bug_equivalence.ys' --
+
+1. Executing Verilog-2005 frontend: 5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv
+Parsing SystemVerilog input from `5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv' to AST representation.
+Generating RTLIL representation for module `\register_reference'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: 5.formal_verification/d.sequential_equivalence/rtl/register_bug.sv
+Parsing SystemVerilog input from `5.formal_verification/d.sequential_equivalence/rtl/register_bug.sv' to AST representation.
+Generating RTLIL representation for module `\register_bug'.
+Successfully finished Verilog frontend.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv:8$proc$1 in module register_reference.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 1 assignment to connection.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~1 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\register_bug.$5.formal_verification/d.sequential_equivalence/rtl/register_bug.sv:8$proc$2'.
+Creating decoders for process `\register_reference.$5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv:8$proc$1'.
+     1/1: $0\q[0:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\register_bug.\q' using process `\register_bug.$5.formal_verification/d.sequential_equivalence/rtl/register_bug.sv:8$proc$2'.
+  created $dff cell `$procdff$6' with positive edge clock.
+Creating register for signal `\register_reference.\q' using process `\register_reference.$5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv:8$proc$1'.
+  created $dff cell `$procdff$7' with positive edge clock.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `register_bug.$5.formal_verification/d.sequential_equivalence/rtl/register_bug.sv:8$proc$2'.
+Found and cleaned up 1 empty switch in `\register_reference.$5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv:8$proc$1'.
+Removing empty process `register_reference.$5.formal_verification/d.sequential_equivalence/rtl/register_reference.sv:8$proc$1'.
+Cleaned up 1 empty switch.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_bug.
+Optimizing module register_reference.
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_bug.
+Optimizing module register_reference.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_bug'.
+Computing hashes of 1 cells of `\register_bug'.
+Finding duplicate cells in `\register_bug'.
+Finding identical cells in module `\register_reference'.
+Computing hashes of 2 cells of `\register_reference'.
+Finding duplicate cells in `\register_reference'.
+Removed a total of 0 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_bug..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \register_reference..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_bug.
+  Optimizing cells in module \register_reference.
+Performed a total of 0 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_bug'.
+Computing hashes of 1 cells of `\register_bug'.
+Finding duplicate cells in `\register_bug'.
+Finding identical cells in module `\register_reference'.
+Computing hashes of 2 cells of `\register_reference'.
+Finding duplicate cells in `\register_reference'.
+Removed a total of 0 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$7 ($dff) from module register_reference (D = \d, Q = \q, rval = 1'0).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_bug..
+Finding unused cells or wires in module \register_reference..
+Removed 1 unused cells and 4 unused wires.
+<suppressed ~3 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_bug.
+Optimizing module register_reference.
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_bug..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \register_reference..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_bug.
+  Optimizing cells in module \register_reference.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_bug'.
+Computing hashes of 1 cells of `\register_bug'.
+Finding duplicate cells in `\register_bug'.
+Finding identical cells in module `\register_reference'.
+Computing hashes of 1 cells of `\register_reference'.
+Finding duplicate cells in `\register_reference'.
+Removed a total of 0 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_bug..
+Finding unused cells or wires in module \register_reference..
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_bug.
+Optimizing module register_reference.
+
+4.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: clk_gold (\clk_gold), clk_gate (\clk_gate) -> clk
+Presumably equivalent wires: rst_gold (\rst_gold), rst_gate (\rst_gate) -> rst
+Presumably equivalent wires: d_gold (\d_gold), d_gate (\d_gate) -> d
+Presumably equivalent wires: q_gold (\q_gold), q_gate (\q_gate) -> q
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \equiv_register_bug
+
+6.2. Analyzing design hierarchy..
+Top module:  \equiv_register_bug
+Removing unused module `\register_bug'.
+Removing unused module `\register_reference'.
+Removed 2 unused modules.
+
+7. Executing EQUIV_SIMPLE pass.
+Found 1 unproven $equiv cells (1 groups) in equiv_register_bug:
+  Trying to prove $equiv for \q:
+ezsat
+ezsat
+ failed.
+Proved 0 previously unproven $equiv cells.
+
+8. Executing EQUIV_INDUCT pass.
+Found 1 unproven $equiv cells in module equiv_register_bug:
+  Proving existence of base case for step 1. (22 clauses over 11 variables)
+  Proving induction step 1. (70 clauses over 31 variables)
+  Proof for induction step failed. Extending to next time step.
+  Proving existence of base case for step 2. (71 clauses over 31 variables)
+  Proving induction step 2. (119 clauses over 51 variables)
+  Proof for induction step failed. Extending to next time step.
+  Proving existence of base case for step 3. (120 clauses over 51 variables)
+  Proving induction step 3. (168 clauses over 71 variables)
+  Proof for induction step failed. Extending to next time step.
+  Proving existence of base case for step 4. (169 clauses over 71 variables)
+  Proving induction step 4. (217 clauses over 91 variables)
+  Proof for induction step failed. Trying to prove individual $equiv from workset.
+  Trying to prove $equiv for \q: failed.
+Proved 0 previously unproven $equiv cells.
+
+9. Executing EQUIV_STATUS pass.
+Found 1 $equiv cells in equiv_register_bug:
+  Of those cells 0 are proven and 1 are unproven.
+  Unproven $equiv $auto$equiv_make.cc:260:find_same_wires$9: \q_gold \q_gate
+Found a total of 1 unproven $equiv cells.
+ERROR: Found 1 unproven $equiv cells in 'equiv_status -assert'.

@@ -1,0 +1,13 @@
+initial
+assume (= [bug.$auto$clk2fflogic.cc:101:sample_data$/d#sampled$29] false)
+assume (= [bug.$auto$clk2fflogic.cc:101:sample_data$/q#sampled$27] false)
+assume (= [bug.$auto$clk2fflogic.cc:87:sample_control_edge$/clk#sampled$31] true)
+assume (= [clk] false)
+assume (= [past_valid] false)
+assume (= [reference.$auto$clk2fflogic.cc:101:sample_data$$0/q[0:0]#sampled$39] false)
+assume (= [reference.$auto$clk2fflogic.cc:101:sample_data$/q#sampled$37] false)
+assume (= [reference.$auto$clk2fflogic.cc:87:sample_control_edge$/clk#sampled$41] true)
+
+state 0
+
+state 1

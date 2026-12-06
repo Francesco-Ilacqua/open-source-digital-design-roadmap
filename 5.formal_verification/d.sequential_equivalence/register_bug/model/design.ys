@@ -1,0 +1,8 @@
+# running in register_bug/src/
+read -formal -sv register_reference.sv register_bug.sv register_formal.sv
+prep -top register_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

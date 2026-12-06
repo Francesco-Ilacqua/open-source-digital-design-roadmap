@@ -1,0 +1,14 @@
+read_verilog -sv 5.formal_verification/c.combinational_equivalence/rtl/mux_reference.sv
+read_verilog -sv 5.formal_verification/c.combinational_equivalence/rtl/mux_bug.sv
+
+miter -equiv -make_outputs -flatten \
+    mux_reference mux_bug equiv_miter
+
+hierarchy -top equiv_miter
+
+prep -top equiv_miter
+
+sat -set-def-inputs \
+    -prove trigger 1 \
+    -show-inputs -show-outputs \
+    -dump_vcd 5.formal_verification/c.combinational_equivalence/reports/mux_counterexample.vcd
