@@ -1,0 +1,29 @@
+
+name: CI Basics
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+jobs:
+  basic-check:
+    name: Basic Repository Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print welcome message
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Show repository structure
+        run: ls -la
+
+      - name: Check README
+        run: test -f README.md
