@@ -1,0 +1,47 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64 -mtune=generic -O2 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/yosys/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Running command `
+    read_verilog -sv 4.logic_synthesis/c.logic_optimization/rtl/logic_optimization_demo.sv;
+    hierarchy -top logic_optimization_demo;
+    tee -o 4.logic_synthesis/c.logic_optimization/reports/before_optimization_stat.txt stat;
+' --
+
+1. Executing Verilog-2005 frontend: 4.logic_synthesis/c.logic_optimization/rtl/logic_optimization_demo.sv
+Parsing SystemVerilog input from `4.logic_synthesis/c.logic_optimization/rtl/logic_optimization_demo.sv' to AST representation.
+Generating RTLIL representation for module `\logic_optimization_demo'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \logic_optimization_demo
+
+2.2. Analyzing design hierarchy..
+Top module:  \logic_optimization_demo
+Removed 0 unused modules.
+
+3. Printing statistics.
+
+=== logic_optimization_demo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+        6 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        3 cells
+        2   $and
+        1   $or
+
+End of script. Logfile hash: a538024bc1, time: 0.01s, user: 0.01s, system: 0.00s, MEM: 22.21 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64 -mtune=generic -O2 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/yosys/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 72% 2x read_verilog (0 sec), 9% 1x stat (0 sec), ...

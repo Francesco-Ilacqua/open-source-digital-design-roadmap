@@ -1,0 +1,152 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64 -mtune=generic -O2 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/yosys/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Running command `
+    read_verilog -sv 4.logic_synthesis/c.logic_optimization/rtl/logic_optimization_demo.sv;
+    hierarchy -top logic_optimization_demo;
+    opt;
+    tee -o 4.logic_synthesis/c.logic_optimization/reports/after_optimization_stat.txt stat;
+    write_verilog -noattr 4.logic_synthesis/c.logic_optimization/netlist/logic_optimization_netlist.v;
+' --
+
+1. Executing Verilog-2005 frontend: 4.logic_synthesis/c.logic_optimization/rtl/logic_optimization_demo.sv
+Parsing SystemVerilog input from `4.logic_synthesis/c.logic_optimization/rtl/logic_optimization_demo.sv' to AST representation.
+Generating RTLIL representation for module `\logic_optimization_demo'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \logic_optimization_demo
+
+2.2. Analyzing design hierarchy..
+Top module:  \logic_optimization_demo
+Removed 0 unused modules.
+
+3. Executing OPT pass (performing simple optimizations).
+
+3.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_optimization_demo.
+
+3.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_optimization_demo'.
+Computing hashes of 3 cells of `\logic_optimization_demo'.
+Finding duplicate cells in `\logic_optimization_demo'.
+Computing hashes of 2 cells of `\logic_optimization_demo'.
+Finding duplicate cells in `\logic_optimization_demo'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_optimization_demo..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_optimization_demo.
+Performed a total of 0 changes.
+
+3.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_optimization_demo'.
+Computing hashes of 2 cells of `\logic_optimization_demo'.
+Finding duplicate cells in `\logic_optimization_demo'.
+Removed a total of 0 cells.
+
+3.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_optimization_demo..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_optimization_demo.
+<suppressed ~1 debug messages>
+
+3.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_optimization_demo..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_optimization_demo.
+Performed a total of 0 changes.
+
+3.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_optimization_demo'.
+Computing hashes of 1 cells of `\logic_optimization_demo'.
+Finding duplicate cells in `\logic_optimization_demo'.
+Removed a total of 0 cells.
+
+3.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_optimization_demo..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_optimization_demo.
+
+3.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_optimization_demo..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_optimization_demo.
+Performed a total of 0 changes.
+
+3.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_optimization_demo'.
+Computing hashes of 1 cells of `\logic_optimization_demo'.
+Finding duplicate cells in `\logic_optimization_demo'.
+Removed a total of 0 cells.
+
+3.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_optimization_demo..
+
+3.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_optimization_demo.
+
+3.23. Finished fast OPT passes. (There is nothing left to do.)
+
+4. Printing statistics.
+
+=== logic_optimization_demo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $and
+
+5. Executing Verilog backend.
+
+5.1. Executing BMUXMAP pass.
+
+5.2. Executing DEMUXMAP pass.
+Dumping module `\logic_optimization_demo'.
+
+End of script. Logfile hash: 4b61557a20, time: 0.01s, user: 0.01s, system: 0.00s, MEM: 25.21 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64 -mtune=generic -O2 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/yosys/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 34% 4x opt_merge (0 sec), 18% 2x read_verilog (0 sec), ...

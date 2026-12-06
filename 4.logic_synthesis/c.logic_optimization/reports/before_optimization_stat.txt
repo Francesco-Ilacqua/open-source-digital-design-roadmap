@@ -1,0 +1,17 @@
+
+3. Printing statistics.
+
+=== logic_optimization_demo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+        6 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        3 cells
+        2   $and
+        1   $or
+

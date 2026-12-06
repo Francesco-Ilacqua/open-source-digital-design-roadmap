@@ -1,0 +1,25 @@
+--- 4.logic_synthesis/c.logic_optimization/reports/before_optimization_stat.txt	2026-12-06 12:51:55.892718847 +0100
++++ 4.logic_synthesis/c.logic_optimization/reports/after_optimization_stat.txt	2026-12-06 12:51:55.913899157 +0100
+@@ -1,17 +1,16 @@
+ 
+-3. Printing statistics.
++4. Printing statistics.
+ 
+ === logic_optimization_demo ===
+ 
+         +----------Local Count, excluding submodules.
+         | 
+-        6 wires
+-        6 wire bits
++        3 wires
++        3 wire bits
+         3 public wires
+         3 public wire bits
+         3 ports
+         3 port bits
+-        3 cells
+-        2   $and
+-        1   $or
++        1 cells
++        1   $and
+ 
