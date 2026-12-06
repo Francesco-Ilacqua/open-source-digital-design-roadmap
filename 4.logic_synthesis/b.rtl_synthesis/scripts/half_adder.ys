@@ -1,0 +1,19 @@
+
+# ==========================================
+# Half Adder - RTL Synthesis Script
+# ==========================================
+
+# Read SystemVerilog source
+read_verilog -sv 2.cocotb_simulation_verification/b.combinational_testing/half_adder.sv
+
+# Select top-level module
+hierarchy -top half_adder
+
+# Run synthesis
+synth -top half_adder
+
+# Save synthesis statistics to a report
+tee -o 4.logic_synthesis/b.rtl_synthesis/reports/half_adder_stat.txt stat
+
+# Export synthesized netlist
+write_verilog -noattr 4.logic_synthesis/b.rtl_synthesis/netlist/half_adder_netlist.v
