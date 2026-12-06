@@ -1,5 +1,9 @@
 # Open-Source Digital Design & VLSI Roadmap
 
+![CI Basics](https://github.com/Francesco-Ilacqua/open-source-digital-design-roadmap/actions/workflows/ci-basics.yml/badge.svg)
+![RTL Simulation CI](https://github.com/Francesco-Ilacqua/open-source-digital-design-roadmap/actions/workflows/rtl-simulation.yml/badge.svg)
+![RTL Regression CI](https://github.com/Francesco-Ilacqua/open-source-digital-design-roadmap/actions/workflows/rtl-regression.yml/badge.svg)
+
 A practical, step-by-step learning path to explore digital hardware design, simulation, verification, synthesis, and physical implementation using open-source tools.
 
 The repository is organized into numbered stages, starting with basic RTL design and progressively moving towards ASIC and FPGA implementation.
