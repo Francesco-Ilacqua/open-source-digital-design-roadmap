@@ -64,4 +64,3 @@ jobs:
             2.cocotb_simulation_verification/b.combinational_testing/sim_build_${{ matrix.circuit }}/*.fst
           if-no-files-found: warn
           retention-days: 14
-1
