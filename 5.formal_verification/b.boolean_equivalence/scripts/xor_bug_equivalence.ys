@@ -1,0 +1,9 @@
+read_verilog -sv 5.formal_verification/b.boolean_equivalence/rtl/xor_reference.sv
+read_verilog -sv 5.formal_verification/b.boolean_equivalence/rtl/xor_bug.sv
+
+equiv_make xor_reference xor_bug equiv_bug
+hierarchy -top equiv_bug
+
+equiv_simple
+
+tee -o 5.formal_verification/b.boolean_equivalence/reports/bug_equivalence_status.txt equiv_status -assert
