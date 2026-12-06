@@ -1,0 +1,56 @@
+
+name: RTL Regression CI
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+jobs:
+  rtl-regression:
+    name: Regression - ${{ matrix.circuit }}
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        circuit:
+          - half_adder
+          - mux2to1
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+
+      - name: Check simulator version
+        run: |
+          iverilog -V
+          vvp -V
+
+      - name: Install Cocotb
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install cocotb==2.1.0
+
+      - name: Clean simulation artifacts
+        working-directory: 2.cocotb_simulation_verification/b.combinational_testing
+        run: |
+          rm -rf sim_build_half_adder sim_build_mux2to1 results.xml
+
+      - name: Run RTL simulation
+        working-directory: 2.cocotb_simulation_verification/b.combinational_testing
+        run: make CIRCUIT=${{ matrix.circuit }}
