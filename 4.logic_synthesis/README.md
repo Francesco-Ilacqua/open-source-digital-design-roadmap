@@ -1,153 +1,29 @@
-# Stage 4 – Logic Synthesis
+## Exercises
 
-## Overview
+| Exercise | Topic              | Main Activities                                          |
+| -------- | ------------------ | -------------------------------------------------------- |
+| A        | Yosys Introduction | Install Yosys, read RTL and inspect synthesis statistics |
+| B        | RTL Synthesis      | Automate synthesis using Yosys scripts                   |
+| C        | Logic Optimization | Compare logic before and after optimization              |
+| D        | Gate-Level Netlist | Generate and inspect a synthesized netlist               |
+| E        | Technology Mapping | Map generic logic to Nangate45 standard cells            |
+| F        | Synthesis Reports  | Analyze cell statistics and area reports                 |
 
-This stage introduces Logic Synthesis, a fundamental step in the digital hardware design flow.
+## Tools Used
 
-Logic synthesis is the process of transforming an RTL (Register Transfer Level) description into a gate-level representation of a digital circuit.
+- **Yosys:** Open-source RTL synthesis framework.
+- **Nangate45:** Standard-cell library used for technology mapping.
+- **SystemVerilog:** Hardware description language used for RTL designs.
 
-During the previous stages, we learned how to describe digital circuits using SystemVerilog, simulate their behavior with Icarus Verilog, verify them with Cocotb, and automate the verification process using Makefiles and GitHub Actions.
+## Stage Completion
 
-In this stage, we move from functional verification to hardware implementation analysis.
+After completing this stage, the repository demonstrates a basic synthesis flow:
 
-We will use **Yosys**, an open-source RTL synthesis framework, to analyze, optimize, and synthesize digital designs.
+1. RTL source analysis.
+2. Generic logic synthesis.
+3. Logic optimization.
+4. Gate-level netlist generation.
+5. Technology mapping.
+6. Synthesis report analysis.
 
-## Objectives
-
-The main objectives of this stage are:
-
-- Understand the purpose of logic synthesis in the digital design flow.
-- Learn the fundamentals of RTL synthesis.
-- Become familiar with the Yosys synthesis framework.
-- Analyze how RTL descriptions are converted into logic structures.
-- Understand basic logic optimization techniques.
-- Generate and inspect gate-level netlists.
-- Explore technology mapping.
-- Interpret synthesis reports and design statistics.
-
-## What Is Logic Synthesis?
-
-Logic synthesis transforms an RTL description into an equivalent logical implementation.
-
-For example, consider a simple Half Adder:
-
-```systemverilog
-module half_adder (
-    input  logic a,
-    input  logic b,
-    output logic sum,
-    output logic carry
-);
-
-    assign sum   = a ^ b;
-    assign carry = a & b;
-
-endmodule
-```
-
-The synthesis tool analyzes the RTL description and identifies the required logic operations:
-
-- XOR gate for the sum output.
-- AND gate for the carry output.
-
-The resulting logic representation describes how the circuit can be implemented using hardware components.
-
-## Logic Synthesis Flow
-
-A simplified synthesis flow can be represented as follows:
-
-```text
-        RTL Description
-       (SystemVerilog)
-              |
-              v
-       RTL Elaboration
-              |
-              v
-       Logic Optimization
-              |
-              v
-       Technology Mapping
-              |
-              v
-       Gate-Level Netlist
-              |
-              v
-       Synthesis Reports
-```
-
-Each step contributes to transforming the behavioral or structural RTL description into an implementation-oriented representation.
-
-## Main Tool: Yosys
-
-Yosys is an open-source framework for RTL synthesis.
-
-It supports several synthesis and optimization operations, including:
-
-- RTL parsing and elaboration.
-- Logic optimization.
-- Process conversion.
-- Boolean optimization.
-- Technology mapping.
-- Netlist generation.
-- Design statistics and reporting.
-
-Official resources:
-
-- Website: https://yosyshq.net/yosys/
-- GitHub repository: https://github.com/YosysHQ/yosys
-- Documentation: https://yosyshq.readthedocs.io/
-
-## Directory Structure
-
-The stage is organized into the following exercises:
-
-```text
-4.logic_synthesis/
-├── README.md
-├── a.yosys_introduction/
-├── b.rtl_synthesis/
-├── c.logic_optimization/
-├── d.gate_level_netlist/
-├── e.technology_mapping/
-└── f.synthesis_reports/
-```
-
-### Exercise Descriptions
-
-| Exercise | Description |
-|---|---|
-| a.yosys_introduction | Introduction to Yosys, installation, basic commands, and tool environment |
-| b.rtl_synthesis | Reading and synthesizing RTL designs |
-| c.logic_optimization | Exploring logic optimization techniques |
-| d.gate_level_netlist | Generating and inspecting gate-level netlists |
-| e.technology_mapping | Understanding technology libraries and mapping |
-| f.synthesis_reports | Analyzing synthesis statistics and reports |
-
-## Expected Learning Outcomes
-
-At the end of this stage, we should be able to:
-
-- Run basic Yosys synthesis commands.
-- Understand the main steps of an RTL synthesis flow.
-- Synthesize simple SystemVerilog modules.
-- Interpret the logical structure generated by synthesis.
-- Generate and inspect gate-level netlists.
-- Understand the role of technology mapping.
-- Analyze basic synthesis statistics.
-
-## Relationship with Previous Stages
-
-This stage builds on the knowledge acquired in the previous sections:
-
-- **Stage 1 – RTL Design Fundamentals:** understanding digital logic and RTL descriptions.
-- **Stage 2 – Cocotb Simulation and Verification:** verifying functional correctness through simulation.
-- **Stage 3 – Project Organization and Automation:** organizing projects and automating verification with Makefiles and GitHub Actions.
-
-Stage 4 introduces the synthesis process, connecting RTL design and functional verification to hardware implementation.
-
-## Next Stage
-
-After completing Logic Synthesis, the roadmap will continue with Formal Verification, followed by Static Timing Analysis, Physical Design, Layout Verification, and FPGA implementation.
-
-The goal is to progressively understand the complete open-source digital hardware design flow.
+The next stages will explore formal verification, Static Timing Analysis (STA), and physical design.
