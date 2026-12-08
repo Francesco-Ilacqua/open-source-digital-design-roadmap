@@ -14,3 +14,10 @@
 # Python temporary files
 **/__pycache__/
 *.pyc
+
+# SymbiYosys generated work directories
+**/assertions/
+**/assertions_cover/
+
+# Temporary exercise files
+**/TODO.fixme

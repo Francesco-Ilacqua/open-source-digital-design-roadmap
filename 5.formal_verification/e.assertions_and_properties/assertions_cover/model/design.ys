@@ -1,8 +1,0 @@
-# running in assertions_cover/src/
-read -formal -sv register_enable.sv register_enable_formal.sv
-prep -top register_enable_formal
-
-hierarchy -smtcheck
-rename -witness
-write_jny -no-connections ../model/design.json
-write_rtlil ../model/design.il
