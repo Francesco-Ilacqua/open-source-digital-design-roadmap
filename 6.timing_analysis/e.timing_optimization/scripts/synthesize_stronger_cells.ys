@@ -1,0 +1,19 @@
+
+read_verilog -sv 6.timing_analysis/e.timing_optimization/rtl/timing_optimization_demo.sv
+
+hierarchy -top timing_optimization_demo
+
+synth -top timing_optimization_demo -noabc
+
+dfflibmap \
+    -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+abc \
+    -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib \
+    -D 100
+
+clean
+
+stat -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+write_verilog -noattr 6.timing_analysis/e.timing_optimization/netlist/timing_optimization_stronger.v

@@ -1,0 +1,20 @@
+TIMING OPTIMIZATION - EXPERIMENT 1
+
+Baseline:
+  Cells: 28
+  Area: 54.796
+  Data arrival: 0.13 ns
+  Slack: 4.73 ns
+
+Optimized RTL:
+  Cells: 28
+  Area: 54.796
+  Data arrival: 0.13 ns
+  Slack: 4.73 ns
+
+Conclusion:
+The Boolean simplification did not change the mapped
+netlist or timing results.
+
+ABC already performed the equivalent logic optimization
+during technology mapping.

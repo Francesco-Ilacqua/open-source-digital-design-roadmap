@@ -1,0 +1,102 @@
+OpenSTA 3.2.0 e360333b21 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk                  5.00        0.00      2.50
+Startpoint: _53_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _50_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _53_/CK (DFF_X1)
+   0.09    0.09 ^ _53_/Q (DFF_X1)
+   0.01    0.10 v _32_/ZN (NOR2_X1)
+   0.03    0.13 ^ _33_/ZN (NOR2_X1)
+   0.03    0.16 ^ _34_/ZN (AND2_X1)
+   0.00    0.16 ^ _50_/D (DFF_X1)
+           0.16   data arrival time
+
+   5.00    5.00   clock core_clk (rise edge)
+   0.00    5.00   clock network delay (ideal)
+  -0.10    4.90   clock uncertainty
+   0.00    4.90   clock reconvergence pessimism
+           4.90 ^ _50_/CK (DFF_X1)
+  -0.03    4.87   library setup time
+           4.87   data required time
+---------------------------------------------------------
+           4.87   data required time
+          -0.16   data arrival time
+---------------------------------------------------------
+           4.71   slack (MET)
+
+
+Startpoint: _53_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _48_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _53_/CK (DFF_X1)
+   0.09    0.09 ^ _53_/Q (DFF_X1)
+   0.01    0.10 v _32_/ZN (NOR2_X1)
+   0.03    0.13 ^ _33_/ZN (NOR2_X1)
+   0.02    0.15 v _37_/ZN (OAI21_X1)
+   0.01    0.16 ^ _38_/ZN (INV_X1)
+   0.00    0.16 ^ _48_/D (DFF_X1)
+           0.16   data arrival time
+
+   5.00    5.00   clock core_clk (rise edge)
+   0.00    5.00   clock network delay (ideal)
+  -0.10    4.90   clock uncertainty
+   0.00    4.90   clock reconvergence pessimism
+           4.90 ^ _48_/CK (DFF_X1)
+  -0.03    4.87   library setup time
+           4.87   data required time
+---------------------------------------------------------
+           4.87   data required time
+          -0.16   data arrival time
+---------------------------------------------------------
+           4.71   slack (MET)
+
+
+Startpoint: _54_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _49_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _54_/CK (DFF_X1)
+   0.08    0.08 v _54_/Q (DFF_X1)
+   0.04    0.12 ^ _35_/ZN (AOI21_X1)
+   0.01    0.13 v _36_/ZN (NOR2_X1)
+   0.00    0.13 v _49_/D (DFF_X1)
+           0.13   data arrival time
+
+   5.00    5.00   clock core_clk (rise edge)
+   0.00    5.00   clock network delay (ideal)
+  -0.10    4.90   clock uncertainty
+   0.00    4.90   clock reconvergence pessimism
+           4.90 ^ _49_/CK (DFF_X1)
+  -0.04    4.86   library setup time
+           4.86   data required time
+---------------------------------------------------------
+           4.86   data required time
+          -0.13   data arrival time
+---------------------------------------------------------
+           4.73   slack (MET)
+
+
