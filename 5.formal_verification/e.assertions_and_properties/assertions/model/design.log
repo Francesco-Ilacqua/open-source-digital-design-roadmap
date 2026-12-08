@@ -1,0 +1,362 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: register_enable.sv
+Parsing formal SystemVerilog input from `register_enable.sv' to AST representation.
+Storing AST representation for module `$abstract\register_enable'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: register_enable_formal.sv
+Parsing formal SystemVerilog input from `register_enable_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\register_enable_formal'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\register_enable_formal'.
+Generating RTLIL representation for module `\register_enable_formal'.
+
+3.2.1. Analyzing design hierarchy..
+Top module:  \register_enable_formal
+
+3.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\register_enable'.
+Generating RTLIL representation for module `\register_enable'.
+
+3.2.3. Analyzing design hierarchy..
+Top module:  \register_enable_formal
+Used module:     \register_enable
+
+3.2.4. Analyzing design hierarchy..
+Top module:  \register_enable_formal
+Used module:     \register_enable
+Removing unused module `$abstract\register_enable_formal'.
+Removing unused module `$abstract\register_enable'.
+Removed 2 unused modules.
+Module register_enable_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.3. Executing PROC pass (convert processes to netlists).
+
+3.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $register_enable.sv:10$proc$25 in module register_enable.
+Marked 1 switch rules as full_case in process $register_enable_formal.sv:24$proc$4 in module register_enable_formal.
+Removed a total of 0 dead cases.
+
+3.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 10 assignments to connections.
+
+3.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\register_enable_formal.$register_enable_formal.sv:14$proc$24'.
+  Set init value: \prev_q = 1'0
+Found init rule in `\register_enable_formal.$register_enable_formal.sv:13$proc$23'.
+  Set init value: \prev_d = 1'0
+Found init rule in `\register_enable_formal.$register_enable_formal.sv:12$proc$22'.
+  Set init value: \prev_en = 1'0
+Found init rule in `\register_enable_formal.$register_enable_formal.sv:11$proc$21'.
+  Set init value: \prev_rst = 1'0
+Found init rule in `\register_enable_formal.$register_enable_formal.sv:10$proc$20'.
+  Set init value: \past_valid = 1'0
+
+3.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~6 debug messages>
+
+3.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\register_enable.$register_enable.sv:10$proc$25'.
+     1/1: $0\q[0:0]
+Creating decoders for process `\register_enable_formal.$register_enable_formal.sv:14$proc$24'.
+Creating decoders for process `\register_enable_formal.$register_enable_formal.sv:13$proc$23'.
+Creating decoders for process `\register_enable_formal.$register_enable_formal.sv:12$proc$22'.
+Creating decoders for process `\register_enable_formal.$register_enable_formal.sv:11$proc$21'.
+Creating decoders for process `\register_enable_formal.$register_enable_formal.sv:10$proc$20'.
+Creating decoders for process `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+     1/5: $register_enable_formal.sv:40$cover$18_EN
+     2/5: $register_enable_formal.sv:38$assert$16_EN
+     3/5: $register_enable_formal.sv:34$assert$11_EN
+     4/5: $register_enable_formal.sv:30$assert$7_EN
+     5/5: $register_enable_formal.sv:26$assume$6_EN
+
+3.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\register_enable.\q' using process `\register_enable.$register_enable.sv:10$proc$25'.
+  created $dff cell `$procdff$52' with positive edge clock.
+Creating register for signal `\register_enable_formal.\past_valid' using process `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+  created $dff cell `$procdff$53' with positive edge clock.
+Creating register for signal `\register_enable_formal.\prev_rst' using process `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+  created $dff cell `$procdff$54' with positive edge clock.
+Creating register for signal `\register_enable_formal.\prev_en' using process `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+  created $dff cell `$procdff$55' with positive edge clock.
+Creating register for signal `\register_enable_formal.\prev_d' using process `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+  created $dff cell `$procdff$56' with positive edge clock.
+Creating register for signal `\register_enable_formal.\prev_q' using process `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+  created $dff cell `$procdff$57' with positive edge clock.
+
+3.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\register_enable.$register_enable.sv:10$proc$25'.
+Removing empty process `register_enable.$register_enable.sv:10$proc$25'.
+Removing empty process `register_enable_formal.$register_enable_formal.sv:14$proc$24'.
+Removing empty process `register_enable_formal.$register_enable_formal.sv:13$proc$23'.
+Removing empty process `register_enable_formal.$register_enable_formal.sv:12$proc$22'.
+Removing empty process `register_enable_formal.$register_enable_formal.sv:11$proc$21'.
+Removing empty process `register_enable_formal.$register_enable_formal.sv:10$proc$20'.
+Found and cleaned up 4 empty switches in `\register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+Removing empty process `register_enable_formal.$register_enable_formal.sv:24$proc$4'.
+Cleaned up 6 empty switches.
+
+3.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_enable.
+Optimizing module register_enable_formal.
+<suppressed ~7 debug messages>
+
+3.4. Executing FUTURE pass.
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_enable.
+Optimizing module register_enable_formal.
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module register_enable...
+Checking module register_enable_formal...
+Warning: Wire register_enable_formal.\clk is used but has no driver.
+Found and reported 1 problems.
+
+3.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_enable..
+Finding unused cells or wires in module \register_enable_formal..
+Removed 1 unused cells and 31 unused wires.
+<suppressed ~3 debug messages>
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_enable.
+Optimizing module register_enable_formal.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_enable'.
+Computing hashes of 3 cells of `\register_enable'.
+Finding duplicate cells in `\register_enable'.
+Finding identical cells in module `\register_enable_formal'.
+Computing hashes of 30 cells of `\register_enable_formal'.
+Finding duplicate cells in `\register_enable_formal'.
+Computing hashes of 29 cells of `\register_enable_formal'.
+Finding duplicate cells in `\register_enable_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_enable..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_enable_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_enable.
+  Optimizing cells in module \register_enable_formal.
+Performed a total of 0 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_enable'.
+Computing hashes of 3 cells of `\register_enable'.
+Finding duplicate cells in `\register_enable'.
+Finding identical cells in module `\register_enable_formal'.
+Computing hashes of 29 cells of `\register_enable_formal'.
+Finding duplicate cells in `\register_enable_formal'.
+Removed a total of 0 cells.
+
+3.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_enable..
+Finding unused cells or wires in module \register_enable_formal..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_enable.
+Optimizing module register_enable_formal.
+
+3.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_enable..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_enable_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+3.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_enable.
+  Optimizing cells in module \register_enable_formal.
+Performed a total of 0 changes.
+
+3.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_enable'.
+Computing hashes of 3 cells of `\register_enable'.
+Finding duplicate cells in `\register_enable'.
+Finding identical cells in module `\register_enable_formal'.
+Computing hashes of 29 cells of `\register_enable_formal'.
+Finding duplicate cells in `\register_enable_formal'.
+Removed a total of 0 cells.
+
+3.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_enable..
+Finding unused cells or wires in module \register_enable_formal..
+
+3.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_enable.
+Optimizing module register_enable_formal.
+
+3.8.14. Finished fast OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+
+3.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_enable..
+Finding unused cells or wires in module \register_enable_formal..
+
+3.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.12. Executing OPT pass (performing simple optimizations).
+
+3.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_enable.
+Optimizing module register_enable_formal.
+
+3.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_enable'.
+Computing hashes of 3 cells of `\register_enable'.
+Finding duplicate cells in `\register_enable'.
+Finding identical cells in module `\register_enable_formal'.
+Computing hashes of 29 cells of `\register_enable_formal'.
+Finding duplicate cells in `\register_enable_formal'.
+Removed a total of 0 cells.
+
+3.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_enable..
+Finding unused cells or wires in module \register_enable_formal..
+
+3.12.4. Finished fast OPT passes.
+
+3.13. Executing SORT pass.
+
+3.14. Printing statistics.
+
+=== register_enable ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+        7 wire bits
+        5 public wires
+        5 public wire bits
+        5 ports
+        5 port bits
+        3 cells
+        1   $dff
+        2   $mux
+
+=== register_enable_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+       25 wire bits
+       10 public wires
+       10 public wire bits
+       28 cells
+        3   $anyseq
+        5   $check
+        5   $dff
+        2   $eq
+        2   $logic_and
+        2   $logic_not
+        8   $mux
+        1   $not
+        1 submodules
+        1   register_enable
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       31 register_enable_formal
+        3 register_enable
+
+        +----------Count including submodules.
+        | 
+       32 wires
+       32 wire bits
+       15 public wires
+       15 public wire bits
+        5 ports
+        5 port bits
+        - memories
+        - memory bits
+        - processes
+       31 cells
+        3   $anyseq
+        5   $check
+        6   $dff
+        2   $eq
+        2   $logic_and
+        2   $logic_not
+       10   $mux
+        1   $not
+        1 submodules
+        1   register_enable
+
+3.15. Executing CHECK pass (checking for obvious problems).
+Checking module register_enable...
+Checking module register_enable_formal...
+Warning: Wire register_enable_formal.\clk is used but has no driver.
+Found and reported 1 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `register_enable_formal'. Setting top module to register_enable_formal.
+
+4.1. Analyzing design hierarchy..
+Top module:  \register_enable_formal
+Used module:     \register_enable
+
+4.2. Analyzing design hierarchy..
+Top module:  \register_enable_formal
+Used module:     \register_enable
+Removed 0 unused modules.
+Module register_enable_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+Warnings: 1 unique messages, 2 total
+End of script. Logfile hash: 5e18e63b9d, time: 0.01s, user: 0.01s, system: 0.00s, MEM: 18.09 MB peak
+Yosys 0.71+211 (git sha1 bc7e35f27, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 14% 5x opt_clean (0 sec), 14% 2x hierarchy (0 sec), ...
