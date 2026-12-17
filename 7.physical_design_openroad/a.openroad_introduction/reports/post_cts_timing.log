@@ -1,0 +1,839 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+Cell type report:                       Count       Area
+  Inverter                                 44      23.41
+  Sequential cell                          32     144.70
+  Multi-Input combinational cell           97     106.13
+  Total                                   173     274.25
+OpenROAD successfully loaded and linked register_bank.
+[INFO IFP-0107] Defining die area using utilization: 30.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (5.000, 5.000) snapped to (5.130, 5.600).
+[INFO IFP-0001] Added 21 rows of 158 site FreePDK45_38x28_10R_NP_162NW_34O.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 40.235 40.235 ) um
+[INFO IFP-0101] Core BBox: (  5.130  5.600 ) ( 35.150 35.000 ) um
+[INFO IFP-0102] Core area:                          882.588 um^2
+[INFO IFP-0103] Total instances area:               274.246 um^2
+[INFO IFP-0104] Effective utilization:                0.311
+[INFO IFP-0105] Number of instances:                    173
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 472
+[INFO PPL-0002] Number of I/O             21
+[INFO PPL-0003] Number of I/O w/sink      21
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 453.38 um.
+Floorplanning completed successfully.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: (  5.130  5.600 ) ( 35.150 35.000 ) um
+[INFO GPL-0036] Movable instances area:        274.246 um^2
+[INFO GPL-0037] Total instances area:          274.246 um^2
+[INFO GPL-0035] Pin density area adjust:        25.532 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:               173
+[INFO GPL-0007] Movable instances:                 173
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    218
+[INFO GPL-0011] Number of pins:                    608
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 40.235 40.235 ) um
+[INFO GPL-0013] Core BBox: (  5.130  5.600 ) ( 35.150 35.000 ) um
+[INFO GPL-0016] Core area:                     882.588 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                   882.588 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:        299.778 um^2
+[INFO GPL-0019] Utilization:                    33.966 %
+[INFO GPL-0020] Standard cells area:           299.778 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 173	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000004 HPWL: 2248610
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000009 HPWL: 1744229
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000008 HPWL: 1746421
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000010 HPWL: 1749009
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000005 HPWL: 1746623
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.3000 is too low for the available free area.
+Automatically adjusting to uniform density 0.3400.
+[INFO GPL-0023] Placement target density:       0.3400
+[INFO GPL-0024] Movable insts average area:      1.733 um^2
+[INFO GPL-0025] Ideal bin area:                  5.097 um^2
+[INFO GPL-0026] Ideal bin count:                   173
+[INFO GPL-0027] Total bin area:                882.588 um^2
+[INFO GPL-0028] Bin count (X, Y):           8 ,      8
+[INFO GPL-0029] Bin size (W * H):       3.752 *  3.675 um
+[INFO GPL-0030] Number of bins:                     64
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9372 |  3.594030e+02 |   +0.00% |  3.44e-14 |      
+       10 |   0.9372 |  3.240210e+02 |   -9.84% |  5.61e-14 |      
+       20 |   0.9372 |  3.238550e+02 |   -0.05% |  9.13e-14 |      
+       30 |   0.9372 |  3.238830e+02 |   +0.01% |  1.49e-13 |      
+       40 |   0.9372 |  3.238805e+02 |   -0.00% |  2.42e-13 |      
+       50 |   0.9372 |  3.238935e+02 |   +0.00% |  3.95e-13 |      
+       60 |   0.9372 |  3.239120e+02 |   +0.01% |  6.43e-13 |      
+       70 |   0.9372 |  3.239275e+02 |   +0.00% |  1.05e-12 |      
+       80 |   0.9372 |  3.239430e+02 |   +0.00% |  1.71e-12 |      
+       90 |   0.9372 |  3.239730e+02 |   +0.01% |  2.78e-12 |      
+      100 |   0.9372 |  3.239790e+02 |   +0.00% |  4.53e-12 |      
+      110 |   0.9372 |  3.242125e+02 |   +0.07% |  7.37e-12 |      
+      120 |   0.9372 |  3.246310e+02 |   +0.13% |  1.20e-11 |      
+      130 |   0.9372 |  3.264255e+02 |   +0.55% |  1.96e-11 |      
+      140 |   0.9372 |  3.306510e+02 |   +1.29% |  3.19e-11 |      
+      150 |   0.9371 |  3.420610e+02 |   +3.45% |  5.19e-11 |      
+      160 |   0.9369 |  3.639220e+02 |   +6.39% |  8.45e-11 |      
+      170 |   0.9124 |  4.128250e+02 |  +13.44% |  1.38e-10 |      
+      180 |   0.8462 |  4.538275e+02 |   +9.93% |  2.24e-10 |      
+      190 |   0.8270 |  5.497710e+02 |  +21.14% |  3.65e-10 |      
+      200 |   0.7805 |  6.031705e+02 |   +9.71% |  5.95e-10 |      
+      210 |   0.7415 |  7.013930e+02 |  +16.28% |  9.69e-10 |      
+      220 |   0.7036 |  7.693295e+02 |   +9.69% |  1.58e-09 |      
+      230 |   0.6583 |  8.251615e+02 |   +7.26% |  2.57e-09 |      
+      240 |   0.6176 |  9.010575e+02 |   +9.20% |  4.19e-09 |      
+      250 |   0.5752 |  9.735570e+02 |   +8.05% |  6.82e-09 |      
+      260 |   0.5281 |  1.046416e+03 |   +7.48% |  1.11e-08 |      
+      270 |   0.4731 |  1.098861e+03 |   +5.01% |  1.81e-08 |      
+      280 |   0.4053 |  1.139112e+03 |   +3.66% |  2.95e-08 |      
+      290 |   0.3456 |  1.164692e+03 |   +2.25% |  4.80e-08 |      
+      300 |   0.3045 |  1.185772e+03 |   +1.81% |  7.15e-08 |      
+      310 |   0.2692 |  1.222078e+03 |   +3.06% |  1.05e-07 |      
+      320 |   0.2384 |  1.250866e+03 |   +2.36% |  1.55e-07 |      
+      330 |   0.2060 |  1.271965e+03 |   +1.69% |  2.29e-07 |      
+      340 |   0.1658 |  1.275398e+03 |   +0.27% |  3.37e-07 |      
+      350 |   0.0995 |  1.249247e+03 |   -2.05% |  4.96e-07 |      
+      350 |   0.0995 |  1.249247e+03 |          |  5.16e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 350
+[INFO GPL-1002] Placed Cell Area              299.7776
+[INFO GPL-1003] Available Free Area           882.5880
+[INFO GPL-1004] Minimum Feasible Density        0.3400 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3774
+[INFO GPL-1008]     - For 80% usage of free space: 0.4246
+[INFO GPL-1009]     - For 50% usage of free space: 0.6793
+[INFO GPL-1014] Final placement area: 299.78 (+0.00%)
+[INFO DPL-0006] Core area: 882.59 um^2, Instances area: 274.25 um^2, Utilization: 31.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                     173
+Diamond Move Success:            173 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement        171.4 u
+average displacement        1.0 u
+max displacement            2.5 u
+original HPWL            1252.5 u
+legalized HPWL           1415.7 u
+delta HPWL                   13 %
+
+Placement completed successfully.
+[INFO CTS-0050] Root buffer is CLKBUF_X3.
+[INFO CTS-0051] Sink buffer is CLKBUF_X3.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    CLKBUF_X3
+[INFO CTS-0049] Characterization buffer is CLKBUF_X3.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 32 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 32.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(15770, 15570), (65170, 65970)].
+[INFO CTS-0024]  Normalized sink region: [(1.12643, 1.11214), (4.655, 4.71214)].
+[INFO CTS-0025]     Width:  3.5286.
+[INFO CTS-0026]     Height: 3.6000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 3.5286 X 1.8000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 1.7643 X 1.8000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 32.
+[INFO CTS-0018]     Created 5 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 5 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:4..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 32
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 42.30 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 0
+Clock core_clock
+   0.07 source latency _311_/CK ^
+  -0.07 target latency _311_/CK ^
+   0.10 clock uncertainty
+   0.00 CRPR
+--------------
+   0.10 setup skew
+
+Clock Tree Synthesis completed successfully.
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[2] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.07    1.07 ^ _277_/ZN (OAI21_X1)
+   0.02    1.09 v _278_/ZN (AOI21_X1)
+   0.07    1.16 ^ _279_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[2] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[6] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.07    1.07 ^ _294_/ZN (OAI21_X1)
+   0.02    1.09 v _296_/ZN (AOI21_X1)
+   0.07    1.16 ^ _297_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[6] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[0] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.06    1.06 ^ _268_/ZN (OAI21_X1)
+   0.02    1.09 v _269_/ZN (AOI21_X1)
+   0.07    1.16 ^ _270_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[0] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[1] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.06    1.06 ^ _272_/ZN (OAI21_X1)
+   0.02    1.08 v _274_/ZN (AOI21_X1)
+   0.07    1.16 ^ _275_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[1] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[4] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.07    1.07 ^ _286_/ZN (OAI21_X1)
+   0.02    1.09 v _287_/ZN (AOI21_X1)
+   0.07    1.16 ^ _288_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[4] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[5] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.07    1.07 ^ _290_/ZN (OAI21_X1)
+   0.02    1.09 v _291_/ZN (AOI21_X1)
+   0.07    1.16 ^ _292_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[5] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[7] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.06    1.06 ^ _264_/ZN (OAI21_X1)
+   0.02    1.08 v _265_/ZN (AOI21_X1)
+   0.07    1.16 ^ _266_/ZN (AOI21_X1)
+   0.00    1.16 ^ data_out[7] (out)
+           1.16   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.16   data arrival time
+---------------------------------------------------------
+           7.74   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[3] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.06    1.06 ^ _281_/ZN (OAI21_X1)
+   0.02    1.08 v _282_/ZN (AOI21_X1)
+   0.07    1.15 ^ _283_/ZN (AOI21_X1)
+   0.00    1.15 ^ data_out[3] (out)
+           1.15   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.15   data arrival time
+---------------------------------------------------------
+           7.75   slack (MET)
+
+
+Startpoint: addr[1] (input port clocked by core_clock)
+Endpoint: _331_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ addr[1] (in)
+   0.06    1.06 v _166_/ZN (INV_X1)
+   0.24    1.30 ^ _254_/ZN (NOR4_X1)
+   0.08    1.37 ^ _255_/ZN (OR2_X1)
+   0.02    1.39 v _201_/ZN (OAI21_X1)
+   0.00    1.39 v _331_/D (DFF_X1)
+           1.39   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock source latency
+   0.00   10.00 ^ clk (in)
+   0.03   10.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04   10.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00   10.07 ^ _331_/CK (DFF_X1)
+  -0.10    9.97   clock uncertainty
+   0.00    9.97   clock reconvergence pessimism
+  -0.04    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -1.39   data arrival time
+---------------------------------------------------------
+           8.54   slack (MET)
+
+
+Startpoint: addr[1] (input port clocked by core_clock)
+Endpoint: _336_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ addr[1] (in)
+   0.06    1.06 v _166_/ZN (INV_X1)
+   0.24    1.30 ^ _254_/ZN (NOR4_X1)
+   0.08    1.37 ^ _255_/ZN (OR2_X1)
+   0.02    1.39 v _212_/ZN (OAI21_X1)
+   0.00    1.39 v _336_/D (DFF_X1)
+           1.39   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock source latency
+   0.00   10.00 ^ clk (in)
+   0.03   10.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04   10.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00   10.07 ^ _336_/CK (DFF_X1)
+  -0.10    9.97   clock uncertainty
+   0.00    9.97   clock reconvergence pessimism
+  -0.04    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -1.39   data arrival time
+---------------------------------------------------------
+           8.54   slack (MET)
+
+
+Startpoint: data_in[3] (input port clocked by core_clock)
+Endpoint: _317_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[3] (in)
+   0.02    0.02 v _173_/ZN (NAND2_X1)
+   0.02    0.04 ^ _174_/ZN (OAI21_X1)
+   0.00    0.04 ^ _317_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _317_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[3] (input port clocked by core_clock)
+Endpoint: _325_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[3] (in)
+   0.02    0.02 v _188_/ZN (NAND2_X1)
+   0.02    0.04 ^ _190_/ZN (OAI21_X1)
+   0.00    0.04 ^ _325_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _325_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[0] (input port clocked by core_clock)
+Endpoint: _314_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[0] (in)
+   0.02    0.02 v _305_/ZN (NAND2_X1)
+   0.02    0.04 ^ _168_/ZN (OAI21_X1)
+   0.00    0.04 ^ _314_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _314_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[7] (input port clocked by core_clock)
+Endpoint: _329_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[7] (in)
+   0.02    0.02 v _252_/ZN (NAND2_X1)
+   0.02    0.04 ^ _253_/ZN (OAI21_X1)
+   0.00    0.04 ^ _329_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _329_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _327_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.02    0.02 v _193_/ZN (NAND2_X1)
+   0.02    0.04 ^ _194_/ZN (OAI21_X1)
+   0.00    0.05 ^ _327_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _327_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[6] (input port clocked by core_clock)
+Endpoint: _336_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[6] (in)
+   0.02    0.02 v _210_/ZN (NAND2_X1)
+   0.03    0.05 ^ _212_/ZN (OAI21_X1)
+   0.00    0.05 ^ _336_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _336_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _335_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.02    0.02 v _208_/ZN (NAND2_X1)
+   0.02    0.05 ^ _209_/ZN (OAI21_X1)
+   0.00    0.05 ^ _335_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _335_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[3] (input port clocked by core_clock)
+Endpoint: _333_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[3] (in)
+   0.02    0.02 v _204_/ZN (NAND2_X1)
+   0.02    0.05 ^ _205_/ZN (OAI21_X1)
+   0.00    0.05 ^ _333_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _333_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[0] (input port clocked by core_clock)
+Endpoint: _330_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[0] (in)
+   0.02    0.02 v _197_/ZN (NAND2_X1)
+   0.02    0.05 ^ _198_/ZN (OAI21_X1)
+   0.00    0.05 ^ _330_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _330_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _319_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.02    0.02 v _177_/ZN (NAND2_X1)
+   0.02    0.05 ^ _179_/ZN (OAI21_X1)
+   0.00    0.05 ^ _319_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _319_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Post-CTS timing analysis completed.

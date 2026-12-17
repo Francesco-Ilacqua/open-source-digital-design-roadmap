@@ -1,0 +1,330 @@
+Startpoint: data_in[3] (input port clocked by core_clock)
+Endpoint: _317_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[3] (in)
+   0.02    0.02 v _173_/ZN (NAND2_X1)
+   0.02    0.04 ^ _174_/ZN (OAI21_X1)
+   0.00    0.04 ^ _317_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _317_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[3] (input port clocked by core_clock)
+Endpoint: _325_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[3] (in)
+   0.02    0.02 v _188_/ZN (NAND2_X1)
+   0.02    0.04 ^ _190_/ZN (OAI21_X1)
+   0.00    0.04 ^ _325_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _325_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[0] (input port clocked by core_clock)
+Endpoint: _314_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[0] (in)
+   0.02    0.02 v _305_/ZN (NAND2_X1)
+   0.02    0.04 ^ _168_/ZN (OAI21_X1)
+   0.00    0.04 ^ _314_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _314_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[7] (input port clocked by core_clock)
+Endpoint: _329_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[7] (in)
+   0.02    0.02 v _252_/ZN (NAND2_X1)
+   0.02    0.04 ^ _253_/ZN (OAI21_X1)
+   0.00    0.04 ^ _329_/D (DFF_X1)
+           0.04   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _329_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.04   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _327_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.02    0.02 v _193_/ZN (NAND2_X1)
+   0.02    0.04 ^ _194_/ZN (OAI21_X1)
+   0.00    0.05 ^ _327_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _327_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[6] (input port clocked by core_clock)
+Endpoint: _336_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[6] (in)
+   0.02    0.02 v _210_/ZN (NAND2_X1)
+   0.03    0.05 ^ _212_/ZN (OAI21_X1)
+   0.00    0.05 ^ _336_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _336_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _335_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.02    0.02 v _208_/ZN (NAND2_X1)
+   0.02    0.05 ^ _209_/ZN (OAI21_X1)
+   0.00    0.05 ^ _335_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _335_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[3] (input port clocked by core_clock)
+Endpoint: _333_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[3] (in)
+   0.02    0.02 v _204_/ZN (NAND2_X1)
+   0.02    0.05 ^ _205_/ZN (OAI21_X1)
+   0.00    0.05 ^ _333_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _333_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[0] (input port clocked by core_clock)
+Endpoint: _330_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[0] (in)
+   0.02    0.02 v _197_/ZN (NAND2_X1)
+   0.02    0.05 ^ _198_/ZN (OAI21_X1)
+   0.00    0.05 ^ _330_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _330_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _319_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.02    0.02 v _177_/ZN (NAND2_X1)
+   0.02    0.05 ^ _179_/ZN (OAI21_X1)
+   0.00    0.05 ^ _319_/D (DFF_X1)
+           0.05   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _319_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.05   data arrival time
+---------------------------------------------------------
+          -0.13   slack (VIOLATED)
+
+

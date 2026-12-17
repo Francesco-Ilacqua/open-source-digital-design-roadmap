@@ -1,0 +1,328 @@
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[2] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.05    1.15 ^ _277_/ZN (OAI21_X1)
+   0.02    1.17 v _278_/ZN (AOI21_X1)
+   0.07    1.24 ^ _279_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[2] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[0] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.04    1.15 ^ _268_/ZN (OAI21_X1)
+   0.02    1.17 v _269_/ZN (AOI21_X1)
+   0.07    1.24 ^ _270_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[0] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[6] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.05    1.15 ^ _294_/ZN (OAI21_X1)
+   0.02    1.17 v _296_/ZN (AOI21_X1)
+   0.07    1.24 ^ _297_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[6] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[1] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.04    1.15 ^ _272_/ZN (OAI21_X1)
+   0.02    1.17 v _274_/ZN (AOI21_X1)
+   0.07    1.24 ^ _275_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[1] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[7] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.05    1.15 ^ _264_/ZN (OAI21_X1)
+   0.02    1.17 v _265_/ZN (AOI21_X1)
+   0.07    1.24 ^ _266_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[7] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[4] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.05    1.15 ^ _286_/ZN (OAI21_X1)
+   0.02    1.17 v _287_/ZN (AOI21_X1)
+   0.07    1.24 ^ _288_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[4] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[5] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.05    1.15 ^ _290_/ZN (OAI21_X1)
+   0.02    1.17 v _291_/ZN (AOI21_X1)
+   0.07    1.24 ^ _292_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[5] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: addr[0] (input port clocked by core_clock)
+Endpoint: data_out[3] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 v input external delay
+   0.00    1.00 v addr[0] (in)
+   0.11    1.11 v hold19/Z (CLKBUF_X3)
+   0.04    1.15 ^ _281_/ZN (OAI21_X1)
+   0.02    1.17 v _282_/ZN (AOI21_X1)
+   0.07    1.23 ^ _283_/ZN (AOI21_X1)
+   0.00    1.24 ^ data_out[3] (out)
+           1.24   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock network delay (propagated)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+  -1.00    8.90   output external delay
+           8.90   data required time
+---------------------------------------------------------
+           8.90   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           7.66   slack (MET)
+
+
+Startpoint: en (input port clocked by core_clock)
+Endpoint: _324_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ en (in)
+   0.05    1.05 ^ hold77/Z (CLKBUF_X1)
+   0.03    1.08 ^ hold68/Z (CLKBUF_X1)
+   0.01    1.10 v _218_/ZN (INV_X1)
+   0.03    1.13 v hold69/Z (CLKBUF_X1)
+   0.21    1.33 ^ _249_/ZN (NOR4_X1)
+   0.04    1.37 ^ _250_/ZN (OR2_X1)
+   0.07    1.44 ^ hold5/Z (CLKBUF_X1)
+   0.02    1.45 v _187_/ZN (OAI21_X1)
+   0.03    1.48 v hold59/Z (CLKBUF_X1)
+   0.00    1.48 v _324_/D (DFF_X1)
+           1.48   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock source latency
+   0.00   10.00 ^ clk (in)
+   0.03   10.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04   10.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00   10.07 ^ _324_/CK (DFF_X1)
+  -0.10    9.97   clock uncertainty
+   0.00    9.97   clock reconvergence pessimism
+  -0.04    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -1.48   data arrival time
+---------------------------------------------------------
+           8.45   slack (MET)
+
+
+Startpoint: en (input port clocked by core_clock)
+Endpoint: _326_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ en (in)
+   0.05    1.05 ^ hold77/Z (CLKBUF_X1)
+   0.03    1.08 ^ hold68/Z (CLKBUF_X1)
+   0.01    1.10 v _218_/ZN (INV_X1)
+   0.03    1.13 v hold69/Z (CLKBUF_X1)
+   0.21    1.33 ^ _249_/ZN (NOR4_X1)
+   0.04    1.37 ^ _250_/ZN (OR2_X1)
+   0.07    1.44 ^ hold5/Z (CLKBUF_X1)
+   0.02    1.45 v _192_/ZN (OAI21_X1)
+   0.03    1.48 v hold44/Z (CLKBUF_X1)
+   0.00    1.48 v _326_/D (DFF_X1)
+           1.48   data arrival time
+
+  10.00   10.00   clock core_clock (rise edge)
+   0.00   10.00   clock source latency
+   0.00   10.00 ^ clk (in)
+   0.03   10.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04   10.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00   10.07 ^ _326_/CK (DFF_X1)
+  -0.10    9.97   clock uncertainty
+   0.00    9.97   clock reconvergence pessimism
+  -0.04    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -1.48   data arrival time
+---------------------------------------------------------
+           8.45   slack (MET)
+
+

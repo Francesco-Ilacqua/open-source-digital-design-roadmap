@@ -1,0 +1,363 @@
+Startpoint: _311_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _311_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _311_/CK (DFF_X1)
+   0.09    0.16 v _311_/Q (DFF_X1)
+   0.01    0.17 ^ _242_/ZN (INV_X1)
+   0.01    0.18 v _303_/ZN (OAI22_X1)
+   0.00    0.18 v _311_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _311_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.00   slack (MET)
+
+
+Startpoint: _310_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _310_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _310_/CK (DFF_X1)
+   0.09    0.16 v _310_/Q (DFF_X1)
+   0.01    0.17 ^ _239_/ZN (INV_X1)
+   0.01    0.18 v _302_/ZN (OAI22_X1)
+   0.00    0.18 v _310_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _310_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.00   slack (MET)
+
+
+Startpoint: _308_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _308_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _308_/CK (DFF_X1)
+   0.09    0.16 v _308_/Q (DFF_X1)
+   0.01    0.17 ^ _235_/ZN (INV_X1)
+   0.01    0.18 v _300_/ZN (OAI22_X1)
+   0.00    0.18 v _308_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _308_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: _312_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _312_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _312_/CK (DFF_X1)
+   0.09    0.16 v _312_/Q (DFF_X1)
+   0.01    0.17 ^ _244_/ZN (INV_X1)
+   0.01    0.18 v _304_/ZN (OAI22_X1)
+   0.00    0.18 v _312_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_1__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _312_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: _307_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _307_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _307_/CK (DFF_X1)
+   0.09    0.16 v _307_/Q (DFF_X1)
+   0.01    0.17 ^ _233_/ZN (INV_X1)
+   0.01    0.18 v _299_/ZN (OAI22_X1)
+   0.00    0.18 v _307_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _307_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _335_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.05    0.05 ^ hold86/Z (CLKBUF_X1)
+   0.05    0.10 ^ hold13/Z (CLKBUF_X1)
+   0.01    0.11 v _208_/ZN (NAND2_X1)
+   0.03    0.14 v hold21/Z (CLKBUF_X1)
+   0.02    0.16 ^ _209_/ZN (OAI21_X1)
+   0.03    0.18 ^ hold22/Z (CLKBUF_X1)
+   0.00    0.18 ^ _335_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_3__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _335_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _319_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.05    0.05 ^ hold86/Z (CLKBUF_X1)
+   0.05    0.10 ^ hold13/Z (CLKBUF_X1)
+   0.01    0.11 v _177_/ZN (NAND2_X1)
+   0.03    0.14 v hold33/Z (CLKBUF_X1)
+   0.02    0.16 ^ _179_/ZN (OAI21_X1)
+   0.03    0.18 ^ hold34/Z (CLKBUF_X1)
+   0.00    0.18 ^ _319_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _319_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: data_in[5] (input port clocked by core_clock)
+Endpoint: _327_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ data_in[5] (in)
+   0.05    0.05 ^ hold86/Z (CLKBUF_X1)
+   0.05    0.10 ^ hold13/Z (CLKBUF_X1)
+   0.01    0.11 v _193_/ZN (NAND2_X1)
+   0.03    0.14 v hold14/Z (CLKBUF_X1)
+   0.02    0.16 ^ _194_/ZN (OAI21_X1)
+   0.03    0.19 ^ hold15/Z (CLKBUF_X1)
+   0.00    0.19 ^ _327_/D (DFF_X1)
+           0.19   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_2__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _327_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.01    0.18   library hold time
+           0.18   data required time
+---------------------------------------------------------
+           0.18   data required time
+          -0.19   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: _322_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _322_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _322_/CK (DFF_X1)
+   0.08    0.15 v _322_/Q (DFF_X1)
+   0.01    0.17 ^ _215_/ZN (INV_X1)
+   0.01    0.18 v _183_/ZN (OAI21_X1)
+   0.00    0.18 v _322_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _322_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+
+Startpoint: _328_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _328_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _328_/CK (DFF_X1)
+   0.08    0.15 v _328_/Q (DFF_X1)
+   0.01    0.17 ^ _228_/ZN (INV_X1)
+   0.01    0.18 v _196_/ZN (OAI21_X1)
+   0.00    0.18 v _328_/D (DFF_X1)
+           0.18   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.03    0.03 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.07 ^ clkbuf_2_0__f_clk/Z (CLKBUF_X3)
+   0.00    0.07 ^ _328_/CK (DFF_X1)
+   0.10    0.17   clock uncertainty
+   0.00    0.17   clock reconvergence pessimism
+   0.00    0.17   library hold time
+           0.17   data required time
+---------------------------------------------------------
+           0.17   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+

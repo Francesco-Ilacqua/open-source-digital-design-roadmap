@@ -1,0 +1,20 @@
+# Stage 7A - Nangate45 synthesis
+
+read_verilog -sv rtl/register_bank.sv
+hierarchy -check -top register_bank
+
+# Generic synthesis without technology mapping
+synth -top register_bank -noabc
+
+# Technology mapping
+dfflibmap -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+abc -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+clean
+
+# Reports and mapped netlist
+tee -o reports/synthesis_stat.txt stat -liberty /home/fx/pdk/NanGate45-Synopsys-Enablement/NanGate45/lib/NangateOpenCellLibrary_typical.lib
+
+write_verilog -noattr netlist/register_bank_mapped.v
+
+log Synthesis completed successfully.
